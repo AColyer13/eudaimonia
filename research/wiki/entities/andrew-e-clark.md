@@ -1,0 +1,105 @@
+# Andrew E. Clark
+
+- Slug: `andrew-e-clark`
+- Type: entity
+- Evidence status: KEEP for F082–F084, F094, F095, F097–F099, F105–F107, F127–F130, F137–F141, F143–F147, F149–F154, F156–F159, F176–F180, and F183–F189. DROP for F085, F096, F100, F108, F131, F142, F148, F155, F160, F181, F182, and F190–F192.
+- Raw: MISSING
+- Reopened for this wiki: 2026-11-10
+- Provenance: Lucas, Clark, Georgellis, and Diener 2003
+- Claim IDs: F082, F083, F084, F085, F094, F095, F096, F097, F098, F099, F100, F105, F106, F107, F108, F127, F128, F129, F130, F131, F137, F138, F139, F140, F141, F142, F143, F144, F145, F146, F147, F148, F149, F150, F151, F152, F153, F154, F155, F156, F157, F158, F159, F160, F176, F177, F178, F179, F180, F181, F182, F183, F184, F185, F186, F187, F188, F189, F190, F191, F192
+
+Andrew E. Clark, then at the Département et Laboratoire d’Economie Théorique et Appliquée, is an author of the 2003 German-panel study of marriage and widowhood and of the February 26, 2002 unemployment draft.
+
+## Claim index
+
+- F082 | wiki | KEEP | Lucas et al. 2003, pp. 529–530 | [[lucas-clark-georgellis-diener-2003]]
+- F083 | wiki | KEEP | Lucas et al. 2003, pp. 530–533 and Table 1 | [[lucas-clark-georgellis-diener-2003]]
+- F084 | wiki | KEEP | Lucas et al. 2003, pp. 533–535 and Table 2 | [[lucas-clark-georgellis-diener-2003]]
+- F085 | wiki | DROP | The lasting marriage coefficient is .006, not .115 | [[lucas-clark-georgellis-diener-2003]]
+- F094 | wiki | KEEP | Lucas et al. 2002 draft, pp. 7–8 | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F095 | wiki | KEEP | Lucas et al. 2002 draft, pp. 9–10 and Table 1 | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F096 | wiki | DROP | A 0.399-point gap is not almost one standard deviation | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F097 | wiki | KEEP | Clark et al. 1999, sample description | [[clark-georgellis-sanfey-1999]]
+- F098 | wiki | KEEP | Clark et al. 1999, Table 2 | [[clark-georgellis-sanfey-1999]]
+- F099 | wiki | KEEP | Clark et al. 1999, Table 3 | [[clark-georgellis-sanfey-1999]]
+- F100 | wiki | DROP | The 60% point is a coefficient calculation, not a cell mean | [[clark-georgellis-sanfey-1999]]
+- F105 | wiki | KEEP | Clark and Oswald 2002, pp. 4–5 | [[clark-oswald-2002]]
+- F106 | wiki | KEEP | Clark and Oswald 2002, Table 2, pp. 8–9 | [[clark-oswald-2002]]
+- F107 | wiki | KEEP | Clark and Oswald 2002, Tables 3 and 4, pp. 9–11 | [[clark-oswald-2002]]
+- F108 | wiki | DROP | The abstract’s 7,000 is not the estimation sample | [[clark-oswald-2002]]
+- F127 | wiki | KEEP | SOEPpaper 84, printed pp. 6–7 and Tables 1–2 | [[clark-diener-georgellis-lucas-2008]]
+- F128 | wiki | KEEP | SOEPpaper 84, Table 3 and Table A2 | [[clark-diener-georgellis-lucas-2008]]
+- F129 | wiki | KEEP | SOEPpaper 84, Tables A1 and A2 | [[clark-diener-georgellis-lucas-2008]]
+- F130 | wiki | KEEP | SOEPpaper 84, Table A2 widowhood | [[clark-diener-georgellis-lucas-2008]]
+- F131 | wiki | DROP | Table A2 women’s long marriage coefficient is significant | [[clark-diener-georgellis-lucas-2008]]
+- F137 | wiki | KEEP | Clark 2006, printed pp. 4–6 | [[clark-2006-unemployment-duration]]
+- F138 | wiki | KEEP | Clark 2006, Table 1, printed pp. 17–18 | [[clark-2006-unemployment-duration]]
+- F139 | wiki | KEEP | Clark 2006, Table 2, printed p. 19 | [[clark-2006-unemployment-duration]]
+- F140 | wiki | KEEP | Clark 2006, Table 4, printed p. 21 | [[clark-2006-unemployment-duration]]
+- F141 | wiki | KEEP | Clark 2006, Table 3, printed p. 20 | [[clark-2006-unemployment-duration]]
+- F142 | wiki | DROP | Printed Table 1 coefficients do not give a BHPS minimum of 41 | [[clark-2006-unemployment-duration]]
+- F143 | wiki | KEEP | Clark and Georgellis 2012, printed p. 4 and Tables 1a–1b | [[clark-georgellis-2012-bhps]]
+- F144 | wiki | KEEP | Clark and Georgellis 2012, Table 3 unemployment | [[clark-georgellis-2012-bhps]]
+- F145 | wiki | KEEP | Clark and Georgellis 2012, Table 3 marriage | [[clark-georgellis-2012-bhps]]
+- F146 | wiki | KEEP | Clark and Georgellis 2012, Table 3 widowhood | [[clark-georgellis-2012-bhps]]
+- F147 | wiki | KEEP | Clark and Georgellis 2012, Table 4 GHQ unemployment | [[clark-georgellis-2012-bhps]]
+- F148 | wiki | DROP | Abstract divorce sentence is not the Table 4 GHQ result | [[clark-georgellis-2012-bhps]]
+- F149 | wiki | KEEP | Clark 2001, printed pp. 4–5 | [[clark-2001-social-norm]]
+- F150 | wiki | KEEP | Clark 2001, Table 1, printed p. 27 | [[clark-2001-social-norm]]
+- F151 | wiki | KEEP | Clark 2001, Table 2, printed p. 28 | [[clark-2001-social-norm]]
+- F152 | wiki | KEEP | Clark 2001, Table 3, printed p. 29 | [[clark-2001-social-norm]]
+- F153 | wiki | KEEP | Clark 2001, Table 4, printed p. 30 | [[clark-2001-social-norm]]
+- F154 | wiki | KEEP | Clark 2001, Tables 5 and 6, printed pp. 31–32 | [[clark-2001-social-norm]]
+- F155 | wiki | DROP | Printed p. 6 says column 3 income is insignificant. Table 2 prints −0.013 (SE 0.006) | [[clark-2001-social-norm]]
+- F156 | wiki | KEEP | Clark, Oswald, and Warr 1996, printed pp. 57, 61, and 62 | [[clark-oswald-warr-1996]]
+- F157 | wiki | KEEP | Table 1, printed p. 63 | [[clark-oswald-warr-1996]]
+- F158 | wiki | KEEP | Printed p. 64 and Table 2, printed p. 65 | [[clark-oswald-warr-1996]]
+- F159 | wiki | KEEP | Table 5, printed p. 70, and Table 7, printed p. 73 | [[clark-oswald-warr-1996]]
+- F160 | wiki | DROP | Printed p. 63 says 75.22 percent. Table 1 prints 75.52 | [[clark-oswald-warr-1996]]
+- F176 | wiki | KEEP | January 2002 revision, Table 1, unemployment −£15,000 and −£23,000 a month | [[clark-oswald-2002-life-events]]
+- F177 | wiki | KEEP | Happiness marriage cell £6,000 a month. GHQ cell n.s. | [[clark-oswald-2002-life-events]]
+- F178 | wiki | KEEP | Widowhood −£7,000 and −£14,000 a month | [[clark-oswald-2002-life-events]]
+- F179 | wiki | KEEP | Health cells in Table 1 | [[clark-oswald-2002-life-events]]
+- F180 | wiki | KEEP | Separation and divorce cells in Table 1 | [[clark-oswald-2002-life-events]]
+- F181 | wiki | DROP | Abstract and printed p. 7 do not match Table 1 | [[clark-oswald-2002-life-events]]
+- F182 | wiki | DROP | Section 3 numbers have no regression in this file | [[clark-oswald-2002-life-events]]
+- F183 | wiki | KEEP | August 1995 revision. 5,195 employees. Mean 5.50 | [[clark-oswald-1995-comparison-income]]
+- F184 | wiki | KEEP | Table 2. Log comparison income −0.20 on N 4,039 | [[clark-oswald-1995-comparison-income]]
+- F185 | wiki | KEEP | Table 2. NES comparison income −0.26. Chi-squared 10.8 | [[clark-oswald-1995-comparison-income]]
+- F186 | wiki | KEEP | Table 3 overall. Log comparison income −0.26. Chi-squared 6.7 | [[clark-oswald-1995-comparison-income]]
+- F187 | wiki | KEEP | Table 3 pay. Log income 0.77. Log comparison income −0.31 | [[clark-oswald-1995-comparison-income]]
+- F188 | wiki | KEEP | Table 4. College degree −0.65 on N 4,498 | [[clark-oswald-1995-comparison-income]]
+- F189 | wiki | KEEP | Mean log comparison income 6.5. Standard deviation 0.8 | [[clark-oswald-1995-comparison-income]]
+- F190 | wiki | DROP | −0.20 is not estimated on 5,195. Column 1 income is −0.02 | [[clark-oswald-1995-comparison-income]]
+- F191 | wiki | DROP | “Not rejected” is stated for chi-squared 2.8 only | [[clark-oswald-1995-comparison-income]]
+- F192 | wiki | DROP | Age 36 and the omitted-income pay equation are not printed | [[clark-oswald-1995-comparison-income]]
+
+## Links
+
+- [[job-satisfaction-and-age]] — Job satisfaction and age
+- [[job-satisfaction-u-shaped-in-age]] — Is job satisfaction U-shaped in age?
+- [[clark-oswald-warr-1996]] — Clark, Oswald, and Warr (1996)
+- [[peter-warr]] — Peter Warr
+- [[back-to-baseline-britain]] — Back to baseline in Britain
+- [[clark-2001-social-norm]] — Clark (2001), Unemployment as a Social Norm
+- [[clark-georgellis-2012-bhps]] — Clark and Georgellis (2012)
+- [[social-norm-of-employment]] — Social norm of employment
+- [[unemployment-as-a-social-norm]] — Unemployment as a social norm
+- [[clark-georgellis-sanfey-1999]] — Clark, Georgellis, and Sanfey (1999)
+- [[clark-diener-georgellis-lucas-2008]] — Clark, Diener, Georgellis, and Lucas (2008 SOEPpaper)
+- [[clark-2006-unemployment-duration]] — Clark (2006), Unhappiness and Unemployment Duration
+- [[clark-oswald-1995-comparison-income]] — Clark and Oswald (August 1995 revision)
+- [[comparison-income]] — Comparison income
+- [[satisfaction-and-comparison-income]] — Does job satisfaction fall as comparison income rises?
+- [[clark-oswald-2002]] — Clark and Oswald (2002)
+- [[clark-oswald-2002-life-events]] — Clark and Oswald (January 2002 revision)
+- [[life-events-and-happiness-clark-oswald-2002]] — How large are life events in income units?
+- [[shadow-price-of-life-events]] — Shadow price of life events
+- [[habituation-to-unemployment]] — Habituation to unemployment
+- [[unhappiness-unemployment-duration-2006]] — Unhappiness and unemployment duration
+- [[well-being-in-panels-clark-oswald-2002]] — Well-being in panels
+- [[lucas-clark-georgellis-diener-2002-unemployment-draft]] — Lucas et al. (2002 draft)
+- [[scarring-past-unemployment-1999]] — Scarring from past unemployment
+- [[lucas-clark-georgellis-diener-2003]] — Lucas et al. (2003)
+- [[unemployment-set-point-2002-draft]] — Unemployment and the life-satisfaction set point in the 2002 draft
+- [[reexamining-adaptation-lucas-2003]] — Reexamining adaptation in Lucas et al. (2003)

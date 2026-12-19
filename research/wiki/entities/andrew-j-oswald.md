@@ -1,0 +1,103 @@
+# Andrew J. Oswald
+
+- Slug: `andrew-j-oswald`
+- Type: entity
+- Evidence status: KEEP for F105–F107, F109–F111, F113–F115, F117–F119, F132–F135, F156–F159, F161–F166, F168–F173, F176–F180, and F183–F189. DROP for F108, F112, F116, F120, F136, F160, F167, F174, F175, F181, F182, and F190–F192.
+- Raw: MISSING
+- Reopened for this wiki: 2026-11-13
+- Provenance: Clark and Oswald 2002
+- Claim IDs: F105, F106, F107, F108, F109, F110, F111, F112, F113, F114, F115, F116, F117, F118, F119, F120, F132, F133, F134, F135, F136, F156, F157, F158, F159, F160, F161, F162, F163, F164, F165, F166, F167, F168, F169, F170, F171, F172, F173, F174, F175, F176, F177, F178, F179, F180, F181, F182, F183, F184, F185, F186, F187, F188, F189, F190, F191, F192
+
+Andrew J. Oswald, of the University of Warwick, is the second author of the December 2002 working paper “Well-Being in Panels.”
+
+## Claim index
+
+- F105 | wiki | KEEP | Clark and Oswald 2002, pp. 4–5 | [[clark-oswald-2002]]
+- F106 | wiki | KEEP | Clark and Oswald 2002, Table 2, pp. 8–9 | [[clark-oswald-2002]]
+- F107 | wiki | KEEP | Clark and Oswald 2002, Tables 3 and 4, pp. 9–11 | [[clark-oswald-2002]]
+- F108 | wiki | DROP | The abstract’s 7,000 is not the estimation sample | [[clark-oswald-2002]]
+- F109 | wiki | KEEP | Di Tella et al. 2001, pp. 336–337 | [[di-tella-macculloch-oswald-2001]]
+- F110 | wiki | KEEP | Di Tella et al. 2001, Table 1, p. 338 | [[di-tella-macculloch-oswald-2001]]
+- F111 | wiki | KEEP | Di Tella et al. 2001, pp. 339–340 and Appendix Table A1 | [[di-tella-macculloch-oswald-2001]]
+- F112 | wiki | DROP | One point of unemployment is not equal to one point of inflation | [[di-tella-macculloch-oswald-2001]]
+- F113 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 5–6 and Table 1 | [[blanchflower-oswald-2002]]
+- F114 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 6–7 and Table 2A | [[blanchflower-oswald-2002]]
+- F115 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 13–15 and Appendix 1 | [[blanchflower-oswald-2002]]
+- F116 | wiki | DROP | The OLS widow coefficient is not a $100,000 valuation | [[blanchflower-oswald-2002]]
+- F117 | wiki | KEEP | Blanchflower and Oswald 2004, Table 2A, p. 1364 | [[blanchflower-oswald-2004]]
+- F118 | wiki | KEEP | Blanchflower and Oswald 2004, Table 1, p. 1363 | [[blanchflower-oswald-2004]]
+- F119 | wiki | KEEP | Blanchflower and Oswald 2004, Table 6, p. 1374 | [[blanchflower-oswald-2004]]
+- F120 | wiki | DROP | Table 5 widow coefficient is not a $100,000 valuation | [[blanchflower-oswald-2004]]
+- F132 | wiki | KEEP | Gardner and Oswald manuscript, section 3 and Table 1 | [[gardner-oswald-2006]]
+- F133 | wiki | KEEP | Gardner and Oswald manuscript, Table 2 | [[gardner-oswald-2006]]
+- F134 | wiki | KEEP | Gardner and Oswald manuscript, Tables 3 and 4 | [[gardner-oswald-2006]]
+- F135 | wiki | KEEP | Gardner and Oswald manuscript, Table 8 | [[gardner-oswald-2006]]
+- F136 | wiki | DROP | 0.974 is the within-group change, not the gap versus stayers | [[gardner-oswald-2006]]
+- F156 | wiki | KEEP | Clark, Oswald, and Warr 1996, printed pp. 57, 61, and 62 | [[clark-oswald-warr-1996]]
+- F157 | wiki | KEEP | Table 1, printed p. 63 | [[clark-oswald-warr-1996]]
+- F158 | wiki | KEEP | Printed p. 64 and Table 2, printed p. 65 | [[clark-oswald-warr-1996]]
+- F159 | wiki | KEEP | Table 5, printed p. 70, and Table 7, printed p. 73 | [[clark-oswald-warr-1996]]
+- F160 | wiki | DROP | Printed p. 63 says 75.22 percent. Table 1 prints 75.52 | [[clark-oswald-warr-1996]]
+- F161 | wiki | KEEP | Forthcoming 2008 author file, printed p. 7 | [[blanchflower-oswald-2008-life-cycle]]
+- F162 | wiki | KEEP | Table 1, printed p. 24, minima 35.7, 52.9, and 52.6 | [[blanchflower-oswald-2008-life-cycle]]
+- F163 | wiki | KEEP | Table 2, printed p. 25, minima 34.9, 29.8, and 38.6 | [[blanchflower-oswald-2008-life-cycle]]
+- F164 | wiki | KEEP | Tables 3 and 4 and printed p. 14 | [[blanchflower-oswald-2008-life-cycle]]
+- F165 | wiki | KEEP | Table 5 and Appendix Table 1 | [[blanchflower-oswald-2008-life-cycle]]
+- F166 | wiki | KEEP | Tables 7 and 8 | [[blanchflower-oswald-2008-life-cycle]]
+- F167 | wiki | DROP | Printed pp. 10, 14, and 18 do not match the tables | [[blanchflower-oswald-2008-life-cycle]]
+- F168 | wiki | KEEP | 23 December 2007 manuscript, printed pp. 7–8 | [[oswald-powdthavee-2008-disability]]
+- F169 | wiki | KEEP | Table 1, fixed-effects column | [[oswald-powdthavee-2008-disability]]
+- F170 | wiki | KEEP | Printed pp. 1 and 13, about 30% to 50% | [[oswald-powdthavee-2008-disability]]
+- F171 | wiki | KEEP | Table 1, random-effects column | [[oswald-powdthavee-2008-disability]]
+- F172 | wiki | KEEP | Table A1, three years at 100% disability −0.360 | [[oswald-powdthavee-2008-disability]]
+- F173 | wiki | KEEP | Footnote 10 | [[oswald-powdthavee-2008-disability]]
+- F174 | wiki | DROP | Printed pp. 7 and 12–13 do not match Table 1 | [[oswald-powdthavee-2008-disability]]
+- F175 | wiki | DROP | German prose sum is not the −0.360 cell | [[oswald-powdthavee-2008-disability]]
+- F176 | wiki | KEEP | January 2002 revision, Table 1, unemployment −£15,000 and −£23,000 a month | [[clark-oswald-2002-life-events]]
+- F177 | wiki | KEEP | Happiness marriage cell £6,000 a month. GHQ cell n.s. | [[clark-oswald-2002-life-events]]
+- F178 | wiki | KEEP | Widowhood −£7,000 and −£14,000 a month | [[clark-oswald-2002-life-events]]
+- F179 | wiki | KEEP | Health cells in Table 1 | [[clark-oswald-2002-life-events]]
+- F180 | wiki | KEEP | Separation and divorce cells in Table 1 | [[clark-oswald-2002-life-events]]
+- F181 | wiki | DROP | Abstract and printed p. 7 do not match Table 1 | [[clark-oswald-2002-life-events]]
+- F182 | wiki | DROP | Section 3 numbers have no regression in this file | [[clark-oswald-2002-life-events]]
+- F183 | wiki | KEEP | August 1995 revision. 5,195 employees. Mean 5.50 | [[clark-oswald-1995-comparison-income]]
+- F184 | wiki | KEEP | Table 2. Log comparison income −0.20 on N 4,039 | [[clark-oswald-1995-comparison-income]]
+- F185 | wiki | KEEP | Table 2. NES comparison income −0.26. Chi-squared 10.8 | [[clark-oswald-1995-comparison-income]]
+- F186 | wiki | KEEP | Table 3 overall. Log comparison income −0.26. Chi-squared 6.7 | [[clark-oswald-1995-comparison-income]]
+- F187 | wiki | KEEP | Table 3 pay. Log income 0.77. Log comparison income −0.31 | [[clark-oswald-1995-comparison-income]]
+- F188 | wiki | KEEP | Table 4. College degree −0.65 on N 4,498 | [[clark-oswald-1995-comparison-income]]
+- F189 | wiki | KEEP | Mean log comparison income 6.5. Standard deviation 0.8 | [[clark-oswald-1995-comparison-income]]
+- F190 | wiki | DROP | −0.20 is not estimated on 5,195. Column 1 income is −0.02 | [[clark-oswald-1995-comparison-income]]
+- F191 | wiki | DROP | “Not rejected” is stated for chi-squared 2.8 only | [[clark-oswald-1995-comparison-income]]
+- F192 | wiki | DROP | Age 36 and the omitted-income pay equation are not printed | [[clark-oswald-1995-comparison-income]]
+
+## Links
+
+- [[andrew-e-clark]] — Andrew E. Clark
+- [[peter-warr]] — Peter Warr
+- [[clark-oswald-1995-comparison-income]] — Clark and Oswald (August 1995 revision)
+- [[comparison-income]] — Comparison income
+- [[satisfaction-and-comparison-income]] — Does job satisfaction fall as comparison income rises?
+- [[clark-oswald-warr-1996]] — Clark, Oswald, and Warr (1996)
+- [[job-satisfaction-and-age]] — Job satisfaction and age
+- [[job-satisfaction-u-shaped-in-age]] — Is job satisfaction U-shaped in age?
+- [[clark-oswald-2002]] — Clark and Oswald (2002)
+- [[clark-oswald-2002-life-events]] — Clark and Oswald (January 2002 revision)
+- [[life-events-and-happiness-clark-oswald-2002]] — How large are life events in income units?
+- [[shadow-price-of-life-events]] — Shadow price of life events
+- [[blanchflower-oswald-2002]] — Blanchflower and Oswald (2002 revision)
+- [[blanchflower-oswald-2004]] — Blanchflower and Oswald (2004)
+- [[blanchflower-oswald-2008-life-cycle]] — Blanchflower and Oswald (2008 author file)
+- [[well-being-u-shaped-over-the-life-cycle]] — Is well-being U-shaped over the life cycle?
+- [[life-cycle-u-shape]] — Life-cycle U-shape
+- [[di-tella-macculloch-oswald-2001]] — Di Tella, MacCulloch, and Oswald (2001)
+- [[well-being-over-time-blanchflower-oswald-2002]] — Well-being over time
+- [[preferences-inflation-unemployment-2001]] — Preferences over inflation and unemployment
+- [[gardner-oswald-2006]] — Gardner and Oswald (2006 manuscript)
+- [[jonathan-gardner]] — Jonathan Gardner
+- [[divorcing-couples-happier-gardner-oswald-2006]] — Do divorcing couples become happier?
+- [[well-being-in-panels-clark-oswald-2002]] — Well-being in panels
+- [[oswald-powdthavee-2008-disability]] — Oswald and Powdthavee (2007 manuscript)
+- [[does-happiness-adapt-to-disability]] — Does happiness adapt to disability?
+- [[partial-hedonic-adaptation]] — Partial hedonic adaptation
+- [[nattavudh-powdthavee]] — Nattavudh Powdthavee
