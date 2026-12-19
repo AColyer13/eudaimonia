@@ -1,0 +1,127 @@
+# Hedonic treadmill
+
+- Slug: `hedonic-treadmill`
+- Type: concept
+- Evidence status: KEEP for F065–F067, F069–F071, F073–F075, F082–F084, F086–F088, F090–F092, F094, F095, F097–F099, F101–F103, F105–F107, F109–F111, F113–F115, F117–F119, F127–F130, F132–F135, F137–F141, and F168–F173. DROP for F068, F072, F076, F085, F089, F093, F096, F100, F104, F108, F112, F116, F120, F131, F136, F142, F174, and F175.
+- Raw: MISSING
+- Reopened for this wiki: 2026-11-08
+- Provenance: Diener, Lucas, and Scollon 2006
+- Claim IDs: F065, F066, F067, F068, F069, F070, F071, F072, F073, F074, F075, F076, F082, F083, F084, F085, F086, F087, F088, F089, F090, F091, F092, F093, F094, F095, F096, F097, F098, F099, F100, F101, F102, F103, F104, F105, F106, F107, F108, F109, F110, F111, F112, F113, F114, F115, F116, F117, F118, F119, F120, F127, F128, F129, F130, F131, F132, F133, F134, F135, F136, F137, F138, F139, F140, F141, F142, F168, F169, F170, F171, F172, F173, F174, F175
+
+Diener, Lucas, and Scollon revise the idea that people adapt back to a neutral, unchangeable happiness baseline. Fujita and Diener measure that change in the German panel. Full wording is on [[beyond-the-hedonic-treadmill]] and [[life-satisfaction-set-point-fujita-2005]].
+
+## Claim index
+
+- F065 | wiki | KEEP | Diener, Lucas, and Scollon 2006, abstract, p. 305 | [[diener-lucas-scollon-2006]]
+- F066 | wiki | KEEP | Diener, Lucas, and Scollon 2006, Table 1, p. 308 | [[diener-lucas-scollon-2006]]
+- F067 | wiki | KEEP | Diener, Lucas, and Scollon 2006, pp. 309–310 | [[diener-lucas-scollon-2006]]
+- F068 | wiki | DROP | The 2006 paper does not keep a neutral, unchangeable set point | [[diener-lucas-scollon-2006]]
+- F069 | wiki | KEEP | Fujita and Diener 2005, Method, p. 159 | [[fujita-diener-2005]]
+- F070 | wiki | KEEP | Fujita and Diener 2005, Results, pp. 158–159 | [[fujita-diener-2005]]
+- F071 | wiki | KEEP | Fujita and Diener 2005, Discussion, p. 161 | [[fujita-diener-2005]]
+- F072 | wiki | DROP | 3 points is not two between-person standard deviations | [[fujita-diener-2005]]
+- F073 | wiki | KEEP | Lykken and Tellegen 1996, pp. 187–188 | [[lykken-tellegen-1996]]
+- F074 | wiki | KEEP | Lykken and Tellegen 1996, pp. 187–188 and Table 1 | [[lykken-tellegen-1996]]
+- F075 | wiki | KEEP | Lykken and Tellegen 1996, Method, pp. 186–187 | [[lykken-tellegen-1996]]
+- F076 | wiki | DROP | The 80% figure is not a result for the German life-satisfaction item | [[lykken-tellegen-1996]]
+- F082 | wiki | KEEP | Lucas et al. 2003, pp. 529–530 | [[lucas-clark-georgellis-diener-2003]]
+- F083 | wiki | KEEP | Lucas et al. 2003, pp. 530–533 and Table 1 | [[lucas-clark-georgellis-diener-2003]]
+- F084 | wiki | KEEP | Lucas et al. 2003, pp. 533–535 and Table 2 | [[lucas-clark-georgellis-diener-2003]]
+- F085 | wiki | DROP | The lasting marriage coefficient is .006, not .115 | [[lucas-clark-georgellis-diener-2003]]
+- F086 | wiki | KEEP | Lucas 2007, pp. 717 and 719 | [[lucas-2007-disability]]
+- F087 | wiki | KEEP | Lucas 2007, pp. 719–720 and Table 1 | [[lucas-2007-disability]]
+- F088 | wiki | KEEP | Lucas 2007, pp. 721–722 | [[lucas-2007-disability]]
+- F089 | wiki | DROP | The published 100% figure is 1.27 standard deviations, not 1.20 | [[lucas-2007-disability]]
+- F090 | wiki | KEEP | Brickman et al. 1978, pp. 918–920 | [[brickman-coates-janoff-bulman-1978]]
+- F091 | wiki | KEEP | Brickman et al. 1978, pp. 920–921 and Table 1 | [[brickman-coates-janoff-bulman-1978]]
+- F092 | wiki | KEEP | Brickman et al. 1978, p. 921 | [[brickman-coates-janoff-bulman-1978]]
+- F093 | wiki | DROP | The 1978 paper does not print a 0.75 standard-deviation difference | [[brickman-coates-janoff-bulman-1978]]
+- F094 | wiki | KEEP | Lucas et al. 2002 draft, pp. 7–8 | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F095 | wiki | KEEP | Lucas et al. 2002 draft, pp. 9–10 and Table 1 | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F096 | wiki | DROP | A 0.399-point gap is not almost one standard deviation | [[lucas-clark-georgellis-diener-2002-unemployment-draft]]
+- F097 | wiki | KEEP | Clark et al. 1999, sample description | [[clark-georgellis-sanfey-1999]]
+- F098 | wiki | KEEP | Clark et al. 1999, Table 2 | [[clark-georgellis-sanfey-1999]]
+- F099 | wiki | KEEP | Clark et al. 1999, Table 3 | [[clark-georgellis-sanfey-1999]]
+- F100 | wiki | DROP | The 60% point is a coefficient calculation, not a cell mean | [[clark-georgellis-sanfey-1999]]
+- F101 | wiki | KEEP | Winkelmann and Winkelmann 1998, pp. 3–4 | [[winkelmann-winkelmann-1998]]
+- F102 | wiki | KEEP | Winkelmann and Winkelmann 1998, Table 1 and p. 7 | [[winkelmann-winkelmann-1998]]
+- F103 | wiki | KEEP | Winkelmann and Winkelmann 1998, Table 4, pp. 10–12 | [[winkelmann-winkelmann-1998]]
+- F104 | wiki | DROP | Fixed effects do not remove the unemployment gap | [[winkelmann-winkelmann-1998]]
+- F105 | wiki | KEEP | Clark and Oswald 2002, pp. 4–5 | [[clark-oswald-2002]]
+- F106 | wiki | KEEP | Clark and Oswald 2002, Table 2, pp. 8–9 | [[clark-oswald-2002]]
+- F107 | wiki | KEEP | Clark and Oswald 2002, Tables 3 and 4, pp. 9–11 | [[clark-oswald-2002]]
+- F108 | wiki | DROP | The abstract’s 7,000 is not the estimation sample | [[clark-oswald-2002]]
+- F109 | wiki | KEEP | Di Tella et al. 2001, pp. 336–337 | [[di-tella-macculloch-oswald-2001]]
+- F110 | wiki | KEEP | Di Tella et al. 2001, Table 1, p. 338 | [[di-tella-macculloch-oswald-2001]]
+- F111 | wiki | KEEP | Di Tella et al. 2001, pp. 339–340 and Appendix Table A1 | [[di-tella-macculloch-oswald-2001]]
+- F112 | wiki | DROP | One point of unemployment is not equal to one point of inflation | [[di-tella-macculloch-oswald-2001]]
+- F113 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 5–6 and Table 1 | [[blanchflower-oswald-2002]]
+- F114 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 6–7 and Table 2A | [[blanchflower-oswald-2002]]
+- F115 | wiki | KEEP | Blanchflower and Oswald 2002 revision, pp. 13–15 and Appendix 1 | [[blanchflower-oswald-2002]]
+- F116 | wiki | DROP | The OLS widow coefficient is not a $100,000 valuation | [[blanchflower-oswald-2002]]
+- F117 | wiki | KEEP | Blanchflower and Oswald 2004, Table 2A, p. 1364 | [[blanchflower-oswald-2004]]
+- F118 | wiki | KEEP | Blanchflower and Oswald 2004, Table 1, p. 1363 | [[blanchflower-oswald-2004]]
+- F119 | wiki | KEEP | Blanchflower and Oswald 2004, Table 6, p. 1374 | [[blanchflower-oswald-2004]]
+- F120 | wiki | DROP | Table 5 widow coefficient is not a $100,000 valuation | [[blanchflower-oswald-2004]]
+- F127 | wiki | KEEP | SOEPpaper 84, printed pp. 6–7 and Tables 1–2 | [[clark-diener-georgellis-lucas-2008]]
+- F128 | wiki | KEEP | SOEPpaper 84, Table 3 and Table A2, male unemployment | [[clark-diener-georgellis-lucas-2008]]
+- F129 | wiki | KEEP | SOEPpaper 84, Tables A1 and A2, female unemployment | [[clark-diener-georgellis-lucas-2008]]
+- F130 | wiki | KEEP | SOEPpaper 84, Table A2 widowhood | [[clark-diener-georgellis-lucas-2008]]
+- F131 | wiki | DROP | Table A2 women’s long marriage coefficient is significant | [[clark-diener-georgellis-lucas-2008]]
+- F132 | wiki | KEEP | Gardner and Oswald manuscript, section 3 and Table 1 | [[gardner-oswald-2006]]
+- F133 | wiki | KEEP | Gardner and Oswald manuscript, Table 2 | [[gardner-oswald-2006]]
+- F134 | wiki | KEEP | Gardner and Oswald manuscript, Tables 3 and 4 | [[gardner-oswald-2006]]
+- F135 | wiki | KEEP | Gardner and Oswald manuscript, Table 8 | [[gardner-oswald-2006]]
+- F136 | wiki | DROP | 0.974 is the within-group change, not the gap versus stayers | [[gardner-oswald-2006]]
+- F137 | wiki | KEEP | Clark 2006, printed pp. 4–6 | [[clark-2006-unemployment-duration]]
+- F138 | wiki | KEEP | Clark 2006, Table 1, printed pp. 17–18 | [[clark-2006-unemployment-duration]]
+- F139 | wiki | KEEP | Clark 2006, Table 2, printed p. 19 | [[clark-2006-unemployment-duration]]
+- F140 | wiki | KEEP | Clark 2006, Table 4, printed p. 21 | [[clark-2006-unemployment-duration]]
+- F141 | wiki | KEEP | Clark 2006, Table 3, printed p. 20 | [[clark-2006-unemployment-duration]]
+- F142 | wiki | DROP | Printed Table 1 coefficients do not give a BHPS minimum of 41 | [[clark-2006-unemployment-duration]]
+- F168 | wiki | KEEP | Oswald and Powdthavee manuscript, printed pp. 7–8 | [[oswald-powdthavee-2008-disability]]
+- F169 | wiki | KEEP | Table 1, three-year severe effect −0.405 | [[oswald-powdthavee-2008-disability]]
+- F170 | wiki | KEEP | Printed pp. 1 and 13, about 30% to 50% | [[oswald-powdthavee-2008-disability]]
+- F171 | wiki | KEEP | Table 1 random effects, three-year severe effect −1.057 | [[oswald-powdthavee-2008-disability]]
+- F172 | wiki | KEEP | Table A1, three years at 100% disability −0.360 | [[oswald-powdthavee-2008-disability]]
+- F173 | wiki | KEEP | Footnote 10 | [[oswald-powdthavee-2008-disability]]
+- F174 | wiki | DROP | Printed pp. 12–13 do not match Table 1 | [[oswald-powdthavee-2008-disability]]
+- F175 | wiki | DROP | The German prose sum is not the −0.360 cell | [[oswald-powdthavee-2008-disability]]
+
+## Links
+
+- [[beyond-the-hedonic-treadmill]] — Beyond the hedonic treadmill
+- [[diener-lucas-scollon-2006]] — Diener, Lucas, and Scollon (2006)
+- [[ed-diener]] — Ed Diener
+- [[brickman-coates-janoff-bulman-1978]] — Brickman et al. (1978)
+- [[long-term-disability-lucas-2007]] — Long-term disability in Lucas (2007)
+- [[lottery-winners-and-accident-victims]] — Lottery winners and accident victims
+- [[lucas-2007-disability]] — Lucas (2007)
+- [[clark-georgellis-sanfey-1999]] — Clark, Georgellis, and Sanfey (1999)
+- [[clark-oswald-2002]] — Clark and Oswald (2002)
+- [[baseline-hypothesis]] — Baseline hypothesis
+- [[blanchflower-oswald-2002]] — Blanchflower and Oswald (2002 revision)
+- [[clark-diener-georgellis-lucas-2008]] — Clark, Diener, Georgellis, and Lucas (2008 SOEPpaper)
+- [[lags-and-leads-life-satisfaction-2008]] — Lags and leads in life satisfaction
+- [[di-tella-macculloch-oswald-2001]] — Di Tella, MacCulloch, and Oswald (2001)
+- [[well-being-over-time-blanchflower-oswald-2002]] — Well-being over time
+- [[preferences-inflation-unemployment-2001]] — Preferences over inflation and unemployment
+- [[well-being-in-panels-clark-oswald-2002]] — Well-being in panels
+- [[why-the-unemployed-are-unhappy-1998]] — Why the unemployed are unhappy
+- [[winkelmann-winkelmann-1998]] — Winkelmann and Winkelmann (1998)
+- [[lucas-clark-georgellis-diener-2002-unemployment-draft]] — Lucas et al. (2002 draft)
+- [[scarring-past-unemployment-1999]] — Scarring from past unemployment
+- [[lucas-clark-georgellis-diener-2003]] — Lucas et al. (2003)
+- [[unemployment-set-point-2002-draft]] — Unemployment and the life-satisfaction set point in the 2002 draft
+- [[reexamining-adaptation-lucas-2003]] — Reexamining adaptation in Lucas et al. (2003)
+- [[subjective-well-being]] — Subjective well-being
+- [[gardner-oswald-2006]] — Gardner and Oswald (2006 manuscript)
+- [[marital-dissolution-and-distress]] — Marital dissolution and distress
+- [[divorcing-couples-happier-gardner-oswald-2006]] — Do divorcing couples become happier?
+- [[clark-2006-unemployment-duration]] — Clark (2006)
+- [[habituation-to-unemployment]] — Habituation to unemployment
+- [[unhappiness-unemployment-duration-2006]] — Unhappiness and unemployment duration
+- [[oswald-powdthavee-2008-disability]] — Oswald and Powdthavee (2007 manuscript)
+- [[does-happiness-adapt-to-disability]] — Does happiness adapt to disability?
+- [[partial-hedonic-adaptation]] — Partial hedonic adaptation
+- [[nattavudh-powdthavee]] — Nattavudh Powdthavee
