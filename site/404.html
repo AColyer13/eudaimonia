@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — Eudaimonia</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script>
+      (function () {
+        var path = window.location.pathname.replace(/\/+$/, "");
+        var leaf = path.split("/").pop() || "";
+        if (leaf && leaf !== "404.html" && leaf !== "index.html") {
+          window.location.replace("./#/article/" + encodeURIComponent(leaf.replace(/\.html$/, "")));
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <main class="site-main prose-page">
+      <p class="kicker">Not found</p>
+      <h1>This path is not in the reader.</h1>
+      <p>
+        The Eudaimonia site uses hash links. Return to the
+        <a href="./#/">home page</a> or <a href="./#/browse">browse the wiki</a>.
+      </p>
+    </main>
+  </body>
+</html>

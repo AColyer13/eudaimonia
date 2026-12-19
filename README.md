@@ -1,42 +1,44 @@
 # Eudaimonia
 
-A skeleton Next.js site about **eudaimonia**: human flourishing in Aristotle and the Greek tradition, and how that idea compares with modern happiness.
+A static research reader for **eudaimonia**: human flourishing in Aristotle and the Greek tradition, set beside modern happiness, well-being, and the later empirical wiki on income, work, redistribution, schooling, and business cycles.
 
-Eudaimonia (Greek εὐδαιμονία) is not a mood and not a single pleasant feeling. In Aristotle’s *Nicomachean Ethics* it is the highest human good: excellent activity of the soul, lived over a complete life, with the virtues and — on his account — some goods of fortune. Other Greek writers, including Plato, the Stoics, and Epicurus, argue about what that life requires. Contemporary psychology and ordinary speech often use “happiness” for positive emotion, life satisfaction, or subjective well-being. This project is a place to keep those vocabularies distinct and put them side by side.
+The site is vanilla HTML, CSS, and JavaScript. There are no npm packages. `scripts/build.js` parses the markdown in `research/wiki/` into structured data, writes an allowlisted `_site/` directory, and fails if entries are empty, internal links break, or lab and log files leak into the published output.
 
-The pages are placeholders. Navigation and routes are in place. The writing is not.
+## Live site
 
-## Planned sections
+[https://acolyer13.github.io/eudaimonia/](https://acolyer13.github.io/eudaimonia/)
 
-| Route | Section | What it will cover |
-| --- | --- | --- |
-| `/` | Landing | A short opening, then links into the sections below. |
-| `/overview` | Overview | What eudaimonia means here, and why “happiness” is a risky translation. |
-| `/thinkers` | Key thinkers | Aristotle first, then the Greek arguments around him. |
-| `/concepts` | Core concepts | Virtue, activity, a complete life, external goods, and the practical life versus contemplation. |
-| `/then-vs-now` | Then vs now | Greek flourishing beside modern happiness, well-being, and life satisfaction. |
-| `/sources` | Sources | Primary texts and a short list of later works. Not chosen yet. |
+Deep links use hash routes such as `#/article/eudaimonia`, so they work on the project Pages URL.
 
-Each section page is a TODO list. Replace those lists with the real writing; do not treat them as drafts.
+## Build locally
 
-## Run locally
-
-Requires Node.js 20.9 or newer.
+Requires Node.js 20 or newer. No install step.
 
 ```bash
-npm install
-npm run dev
+node scripts/build.js
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Then serve `_site/` with any static file server, for example:
 
 ```bash
-npm run build
-npm start
+python3 -m http.server --directory _site 4173
 ```
 
-## Stack
+Open [http://localhost:4173](http://localhost:4173).
 
-- Next.js (App Router)
-- TypeScript
-- Tailwind CSS
+## What the reader contains
+
+| Section | Contents |
+| --- | --- |
+| Overview | What eudaimonia means here, and why “happiness” is a risky translation. |
+| Thinkers | Aristotle, Plato, the Stoics, Epicurus, and the modern authors in the wiki. |
+| Concepts | Virtue, a complete life, external goods, and later measures of well-being. |
+| Then vs now | Greek flourishing beside hedonic enjoyment, life satisfaction, and subjective well-being. |
+| Sources | Primary texts, ancient reports, and the papers opened for each claim. |
+| Syntheses | Question-led pages that keep locators, dissents, and dropped claims. |
+
+Search and filters run in the browser. Wiki cross-links resolve to `#/article/<slug>`.
+
+## Research files
+
+`research/` remains the wiki and provenance store. The published site does not include `research/wiki/log.md`, `research/lab/`, `research/findings.tsv`, `research/findings-log.md`, or `research/research-brief.md`.
